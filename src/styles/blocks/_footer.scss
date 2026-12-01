@@ -1,0 +1,76 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.footer {
+  padding-block: fluid(80, 48);
+  background-color: $level-color;
+
+  &__top {
+    @include flex(row, space-between, flex-start, to-rem(48));
+    margin-bottom: fluid(140, 48);
+
+    @include respond-to("tablet-sm") {
+      flex-direction: column;
+    }
+  }
+
+  &__brand {
+    @include flex(column, flex-start, flex-start, to-rem(32));
+  }
+
+  &__logo {
+    @include hover {
+      opacity: 0.8;
+    }
+  }
+
+  &__nav {
+    @include grid(2, fluid(160, 48));
+    padding-right: fluid(110, 0);
+
+    @include respond-to("tablet-sm") {
+      width: 100%;
+      padding-right: 0;
+    }
+
+    @include respond-to("mobile") {
+      grid-template-columns: 1fr;
+      gap: to-rem(24);
+    }
+  }
+
+  &__list {
+    @include flex(column, flex-start, flex-start, to-rem(24));
+  }
+
+  &__link {
+    font-size: to-rem(16);
+    line-height: 1.5;
+    color: $white-color;
+
+    @include hover {
+      color: $primary-color;
+    }
+  }
+
+  &__copyright {
+    font-size: to-rem(16);
+    line-height: 1.5;
+    color: $light-grey-color;
+  }
+}
+
+.socials {
+  @include flex(row, flex-start, center, to-rem(16));
+
+  &__link {
+    @include flex(row, center, center);
+    width: to-rem(24);
+    height: to-rem(24);
+
+    @include hover {
+      transform: translateY(to-rem(-2));
+      opacity: 0.85;
+    }
+  }
+}

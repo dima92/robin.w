@@ -1,0 +1,105 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.photography {
+  padding-block: fluid(120, 64);
+  background-color: $black-color;
+
+  &__header {
+    max-width: to-rem(588);
+    margin-bottom: fluid(64, 32);
+  }
+
+  &__title {
+    margin-bottom: to-rem(24);
+  }
+
+  &__description {
+    @include fluid-text(18, 16, 1.5);
+    color: $light-grey-color;
+  }
+
+  &__tabs {
+    @include flex(row, flex-start, center, fluid(24, 12), wrap);
+    margin-bottom: fluid(40, 24);
+
+    @include respond-to("mobile") {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__tab {
+    padding: to-rem(12) to-rem(16);
+    font-weight: 700;
+    font-size: to-rem(18);
+    line-height: 1.5;
+    text-transform: uppercase;
+    color: $white-color;
+    background-color: transparent;
+    border: 1px solid $primary-color;
+
+    @include hover {
+      background-color: rgba($primary-color, 0.3);
+    }
+
+    &.is-active {
+      background-color: $primary-color;
+
+      @include hover {
+        background-color: $primary-color;
+      }
+    }
+  }
+
+  &__panel {
+    &[hidden] {
+      display: none;
+    }
+
+    &.is-active {
+      animation: fade-in 0.35s ease-in-out;
+    }
+  }
+
+  &__grid {
+    @include grid(4, to-rem(24));
+
+    @include respond-to("tablet") {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond-to("mobile") {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__item {
+    aspect-ratio: 306 / 420;
+    overflow: hidden;
+
+    @include hover {
+      .photography__image {
+        transform: scale(1.04);
+      }
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease-in-out;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(to-rem(8));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

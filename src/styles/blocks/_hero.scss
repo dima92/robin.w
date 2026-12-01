@@ -1,0 +1,122 @@
+@use "sass:math";
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.hero {
+  position: relative;
+  min-height: to-rem(900);
+  padding-top: fluid(310, 120);
+  padding-bottom: to-rem(225, 64);
+  background-color: $black-color;
+  @include flex(column, center, stretch);
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: math.percentage(math.div(900, 1440));
+    background-color: $level-color;
+    z-index: 0;
+
+    @include respond-to("tablet") {
+      display: none;
+    }
+  }
+
+  @include respond-to("tablet") {
+    min-height: auto;
+    padding-top: to-rem(80);
+    padding-bottom: to-rem(48);
+    background-color: $level-color;
+  }
+
+  &__media {
+    position: absolute;
+    top: to-rem(160);
+    left: 0;
+    width: math.percentage(math.div(750, 1440));
+    max-width: to-rem(750);
+    height: to-rem(650);
+    z-index: 1;
+
+    @include respond-to("desktop-sm") {
+      width: 48%;
+      height: to-rem(580);
+    }
+
+    @include respond-to("tablet") {
+      position: static;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      margin-bottom: to-rem(48);
+    }
+  }
+
+  @include respond-to("tablet") {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: to-rem(48);
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+
+    @include respond-to("tablet") {
+      aspect-ratio: 16 / 11;
+    }
+
+    @include respond-to("mobile") {
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  &__container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+  }
+
+  &__content {
+    width: 100%;
+    max-width: to-rem(738);
+    margin-left: auto;
+
+    @include respond-to("desktop-sm") {
+      max-width: to-rem(600);
+    }
+
+    @include respond-to("tablet") {
+      max-width: 100%;
+      margin-left: 0;
+    }
+  }
+
+  &__title {
+    margin-bottom: fluid(32, 16);
+    font-weight: 700;
+    @include fluid-text(78, 32, 1.2);
+    color: $white-color;
+  }
+
+  &__title-muted {
+    display: block;
+    color: rgba($white-color, 0.5);
+
+    @include respond-to("mobile") {
+      display: inline;
+    }
+  }
+
+  &__description {
+    @include fluid-text(18, 16, 1.5);
+    color: $white-color;
+  }
+}

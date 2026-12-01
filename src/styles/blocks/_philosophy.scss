@@ -1,0 +1,67 @@
+@use "sass:math";
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.philosophy {
+  @include grid(2, 0);
+  min-height: to-rem(600);
+  background-color: $accent-peach-color;
+
+  @include respond-to("tablet") {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  &__content {
+    @include flex(column, center, flex-end);
+    padding-block: fluid(120, 48);
+    padding-left: max(
+      #{to-rem($container-padding-x)},
+      calc((100vw - #{to-rem($container-width)}) / 2)
+    );
+    padding-right: fluid(72, 24);
+
+    @include respond-to("tablet") {
+      align-items: flex-start;
+      padding-inline: to-rem(10);
+    }
+  }
+
+  &__inner {
+    @include flex(column, space-between, flex-start);
+    width: 100%;
+    height: 100%;
+    max-width: to-rem(576);
+
+    @include respond-to("tablet") {
+      max-width: 100%;
+    }
+  }
+
+  &__title {
+    margin-bottom: to-rem(24);
+  }
+
+  &__description {
+    margin-bottom: fluid(134, 48);
+    @include fluid-text(18, 16, 1.5);
+    color: $dark-grey-color;
+  }
+
+  &__media {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: to-rem(450);
+
+    @include respond-to("mobile") {
+      min-height: to-rem(320);
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

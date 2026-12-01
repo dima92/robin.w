@@ -1,0 +1,74 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.clients {
+  padding-block: fluid(60, 32);
+  background-color: $black-color;
+  overflow: hidden;
+
+  &__track {
+    display: flex;
+    width: max-content;
+    animation: clients-marquee 28s linear infinite;
+
+    @include hover {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+      width: 100%;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  &__item {
+    @include flex(row, center, center);
+    width: to-rem(340);
+    height: to-rem(140);
+    padding-inline: to-rem(32);
+    border-top: 1px solid $level-color;
+    border-bottom: 1px solid $level-color;
+    border-right: 1px solid $level-color;
+    transition: background-color $transition-duration ease-in-out;
+
+    @include respond-to("tablet") {
+      width: to-rem(240);
+      height: to-rem(110);
+    }
+
+    @include respond-to("mobile") {
+      width: to-rem(180);
+      height: to-rem(90);
+    }
+
+    @include hover {
+      background-color: rgba($level-color, 0.4);
+
+      .clients__logo {
+        opacity: 1;
+      }
+    }
+  }
+
+  &__logo {
+    max-height: to-rem(32);
+    width: auto;
+    object-fit: contain;
+    opacity: 0.65;
+    transition: opacity $transition-duration ease-in-out;
+  }
+}
+
+@keyframes clients-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

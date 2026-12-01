@@ -1,0 +1,67 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.experience {
+  padding-block: fluid(120, 48);
+  background-color: $black-color;
+
+  &__title {
+    max-width: to-rem(690);
+    margin-bottom: fluid(40, 32);
+  }
+
+  &__list {
+    @include grid(3, fluid(24, 16));
+
+    @include respond-to("tablet") {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond-to("tablet-sm") {
+      grid-template-columns: 1fr;
+      gap: to-rem(40);
+    }
+  }
+}
+
+.experience-card {
+  &__number {
+    display: block;
+    margin-bottom: to-rem(8);
+    font-weight: 400;
+    @include fluid-text(117, 84, 1.1);
+    color: $light-grey-color;
+  }
+
+  &__title {
+    margin-bottom: fluid(22, 16);
+    font-weight: 700;
+    @include fluid-text(24, 20, 1.5);
+    color: $white-color;
+  }
+
+  &__company {
+    &--green {
+      color: $accent-green-color;
+    }
+
+    &--blue {
+      color: $accent-blue-color;
+    }
+
+    &--pink {
+      color: $accent-pink-color;
+    }
+  }
+
+  &__description {
+    max-width: to-rem(368);
+    font-size: to-rem(16);
+    line-height: 1.5;
+    color: $light-grey-color;
+
+    @include respond-to("tablet-sm") {
+      max-width: 100%;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+@use "helpers/functions" as *;
+
+// Сетка
+$container-width: 1380;
+$container-padding-x: 15;
+
+// Анимации
+$transition-duration: 0.3s;
+$transition-base: all $transition-duration ease-in-out;
+
+// Шрифты
+$font-family: "Sen", sans-serif;
+// ==========================================================================
+// ЦВЕТОВАЯ ПАЛИТРА (UI-KIT) — ПРОЕКТ ROBIN.W
+// ==========================================================================
+
+$white-color: #fff;
+$black-color: #000;
+$level-color: #181823;
+$light-grey-color: #8491a0;
+$dark-grey-color: #5b6876;
+$primary-color: #5221e6;
+$accent-green-color: #3cc74e;
+$accent-blue-color: #609bff;
+$accent-pink-color: #e95d90;
+$accent-peach-color: #fff3e4;
+$accent-violet-color: #fbe4ff;

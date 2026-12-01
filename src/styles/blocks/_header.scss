@@ -1,0 +1,148 @@
+@use "sass:color";
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+
+  @include respond-to("tablet") {
+    padding-block: to-rem(24);
+  }
+
+  &__container {
+    @include flex(row, space-between, center);
+  }
+
+  &__logo {
+    z-index: 100;
+    flex-shrink: 0;
+
+    @include hover {
+      opacity: 0.8;
+    }
+  }
+
+  &__nav {
+    @include respond-to("tablet") {
+      height: 100dvh;
+      position: fixed;
+      inset: 0;
+      @include flex(column, center, center);
+      background-color: $black-color;
+      color: $white-color;
+      padding: to-rem(40) to-rem(20) to-rem(40);
+      overflow-y: auto;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(to-rem(-12));
+      transition:
+        opacity $transition-duration ease,
+        transform $transition-duration ease,
+        visibility $transition-duration ease;
+      z-index: 99;
+
+      &.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+    }
+  }
+
+  &__burger {
+    display: none;
+
+    @include respond-to("tablet") {
+      position: relative;
+      z-index: 100;
+      display: block;
+      width: to-rem(30);
+      height: to-rem(30);
+      padding: 0;
+      border: none;
+      background-color: transparent;
+
+      span {
+        position: absolute;
+        width: 100%;
+        height: to-rem(2);
+        background-color: $white-color;
+        transition:
+          transform $transition-duration ease-in-out,
+          opacity $transition-duration ease-in-out,
+          width $transition-duration ease-in-out;
+        transform-origin: center;
+
+        &:nth-child(1) {
+          top: to-rem(7);
+        }
+
+        &:nth-child(2) {
+          top: to-rem(14);
+        }
+
+        &:nth-child(3) {
+          top: to-rem(21);
+          width: to-rem(13);
+        }
+      }
+
+      &.is-open {
+        span:nth-child(1) {
+          top: to-rem(14);
+          transform: rotate(45deg);
+        }
+        span:nth-child(2) {
+          opacity: 0;
+        }
+        span:nth-child(3) {
+          top: to-rem(14);
+          width: 100%;
+          transform: rotate(-45deg);
+        }
+      }
+    }
+  }
+}
+
+.nav {
+  &__list {
+    @include flex(row, space-between, center, fluid(20, 10));
+
+    @include respond-to("tablet") {
+      flex-direction: column;
+      gap: to-rem(20);
+      text-align: center;
+    }
+  }
+
+  &__link {
+    @include flex(column, center, center, null, true);
+    padding: to-rem(32) to-rem(24);
+    line-height: 1.5;
+    transition: background-color $transition-duration ease-in-out;
+
+    &::after {
+      content: attr(data-text);
+      height: 0;
+      visibility: hidden;
+      overflow: hidden;
+      user-select: none;
+      pointer-events: none;
+      font-weight: 700;
+    }
+
+    &--accent {
+      font-weight: 700;
+      background-color: $primary-color;
+    }
+
+    @include hover {
+      background-color: color.adjust($primary-color, $lightness: -8%);
+    }
+  }
+}

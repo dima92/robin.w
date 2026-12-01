@@ -1,0 +1,72 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.contact {
+  padding-block: fluid(120, 64);
+  background-color: $black-color;
+
+  &__inner {
+    @include grid(2, fluid(48, 32), null, start);
+    width: 100%;
+    max-width: to-rem(1076);
+    margin-inline: auto;
+
+    @include respond-to("tablet") {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__title {
+    margin-bottom: to-rem(24);
+  }
+
+  &__description {
+    max-width: to-rem(480);
+    @include fluid-text(18, 16, 1.5);
+    color: $light-grey-color;
+
+    @include respond-to("tablet") {
+      max-width: 100%;
+    }
+  }
+}
+
+.contact-form {
+  @include flex(column, flex-start, stretch, to-rem(40));
+
+  &__field {
+    @include flex(column, flex-start, stretch, to-rem(8));
+  }
+
+  &__label {
+    font-size: to-rem(16);
+    line-height: 1.5;
+    color: $white-color;
+  }
+
+  &__input {
+    width: 100%;
+    height: to-rem(50);
+    padding-inline: to-rem(16);
+    font-size: to-rem(16);
+    color: $white-color;
+    background-color: $level-color;
+    border: 1px solid transparent;
+    outline: none;
+
+    &:focus-visible {
+      border-color: $primary-color;
+    }
+
+    &--textarea {
+      height: to-rem(100);
+      padding-block: to-rem(12);
+      resize: vertical;
+    }
+  }
+
+  &__submit {
+    width: 100%;
+    padding-block: to-rem(24);
+  }
+}

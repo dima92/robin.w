@@ -1,0 +1,84 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.testimonials {
+  padding-block: fluid(120, 64);
+  background-color: $black-color;
+
+  &__container {
+    @include grid(2, fluid(72, 32), null, start);
+
+    @include respond-to("tablet") {
+      grid-template-columns: 1fr;
+      gap: to-rem(48);
+    }
+  }
+
+  &__header {
+    position: sticky;
+    top: to-rem(120);
+    max-width: to-rem(588);
+
+    @include respond-to("tablet") {
+      position: static;
+      max-width: 100%;
+    }
+  }
+
+  &__title {
+    margin-bottom: to-rem(24);
+  }
+
+  &__description {
+    margin-bottom: fluid(40, 24);
+    @include fluid-text(18, 16, 1.5);
+    color: $light-grey-color;
+  }
+
+  &__list {
+    @include flex(column, flex-start, stretch, fluid(120, 48));
+  }
+}
+
+.testimonial-card {
+  &__media {
+    width: 100%;
+    aspect-ratio: 636 / 360;
+    overflow: hidden;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__body {
+    padding: fluid(64, 24);
+    border: 1px solid $dark-grey-color;
+    border-top: none;
+  }
+
+  &__quote {
+    margin-bottom: fluid(64, 32);
+    font-weight: 700;
+    @include fluid-text(24, 18, 1.5);
+    color: $white-color;
+  }
+
+  &__author {
+    @include flex(column, flex-start, flex-start, to-rem(4));
+  }
+
+  &__name {
+    font-style: normal;
+    font-weight: 700;
+    @include fluid-text(18, 16, 1.5);
+    color: $light-grey-color;
+  }
+
+  &__role {
+    @include fluid-text(18, 16, 1.5);
+    color: $dark-grey-color;
+  }
+}

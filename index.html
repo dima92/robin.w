@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.svg" type="image/x-icon" />
+    <title>Robin.W</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container container">
+        <a href="#" class="header__logo logo" aria-label="Home">
+          <img
+            src="src/assets/icons/logo.svg"
+            alt="Robin.W Logo"
+            width="79"
+            height="24"
+          />
+        </a>
+
+        <nav class="header__nav nav" aria-label="Main nav" id="main-nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#experience" class="nav__link" data-text="Experience"
+                >Experience</a
+              >
+            </li>
+            <li class="nav__item">
+              <a href="#work" class="nav__link" data-text="Work">Work</a>
+            </li>
+            <li class="nav__item">
+              <a href="#photography" class="nav__link" data-text="Photography"
+                >Photography</a
+              >
+            </li>
+            <li class="nav__item">
+              <a
+                href="#contact"
+                class="nav__link nav__link--accent"
+                data-text="Contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          type="button"
+          class="header__burger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__media">
+          <img
+            src="src/assets/images/hero-bg.jpg"
+            alt="Robin Williams, Product Designer"
+            class="hero__image"
+            width="750"
+            height="650"
+            fetchpriority="high"
+          />
+        </div>
+
+        <div class="hero__container container">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              I’m Robin Williams. A Product Designer
+              <span class="hero__title-muted">based in Italy.</span>
+            </h1>
+            <p class="hero__description">
+              I’m probably the most passionate designer you will ever get to
+              work with. If you have a great project that needs some amazing
+              skills, I’m your guy.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience" id="experience">
+        <div class="experience__container container">
+          <span class="experience__label section-label">Work experience</span>
+          <h2 class="experience__title section-title">
+            Companies I have worked for in the past
+          </h2>
+
+          <ol class="experience__list">
+            <li class="experience__item experience-card">
+              <span class="experience-card__number" aria-hidden="true">01</span>
+              <h3 class="experience-card__title">
+                <span
+                  class="experience-card__company experience-card__company--green"
+                  >Google</span
+                >, Interaction Designer
+              </h3>
+              <p class="experience-card__description">
+                I currently am the lead designer on the interaction design team
+                for Google Play.
+              </p>
+            </li>
+
+            <li class="experience__item experience-card">
+              <span class="experience-card__number" aria-hidden="true">02</span>
+              <h3 class="experience-card__title">
+                <span
+                  class="experience-card__company experience-card__company--blue"
+                  >Facebook</span
+                >, Product Designer
+              </h3>
+              <p class="experience-card__description">
+                I’ve worked on a wide variety of internal tools for facebook
+                over the past 6 years.
+              </p>
+            </li>
+
+            <li class="experience__item experience-card">
+              <span class="experience-card__number" aria-hidden="true">03</span>
+              <h3 class="experience-card__title">
+                <span
+                  class="experience-card__company experience-card__company--pink"
+                  >Dribbble</span
+                >, Graphic Designer
+              </h3>
+              <p class="experience-card__description">
+                I started my design career with Dribbble. I was incharge of
+                creating illustrations for the platform.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="philosophy">
+        <div class="philosophy__content">
+          <div class="philosophy__inner">
+            <h2 class="philosophy__title section-title section-title--dark">
+              Philosophy &amp; values
+            </h2>
+            <p class="philosophy__description">
+              I think everyone wants the same thing - relationship with
+              humanity, peace with the metaphysical, and experience with the
+              universe. I try to grasp these things with my values:
+              authenticity, creativity, &amp; hospitality.
+            </p>
+            <a href="#about" class="philosophy__link text-link"
+              >More about me</a
+            >
+          </div>
+        </div>
+
+        <div class="philosophy__media">
+          <img
+            src="src/assets/images/philosophy.jpg"
+            alt="Hand holding a crystal ball reflecting cherry blossoms"
+            class="philosophy__image"
+            width="720"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section class="skillset" id="skillset">
+        <div class="skillset__container container">
+          <div class="skillset__intro">
+            <h2 class="skillset__title section-title">Skillset</h2>
+            <p class="skillset__description">
+              With skills in over 4 different fields of design, I am the perfect
+              person to hire when it comes to a full fledged project. Whatever
+              your needs are, I can pretty much take on any challenge.
+            </p>
+          </div>
+
+          <ul class="skillset__list">
+            <li class="skillset__item skill-card">
+              <div class="skill-card__icon" aria-hidden="true">
+                <img
+                  src="src/assets/icons/product-design.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+              </div>
+              <h3 class="skill-card__title">Product Design</h3>
+              <p class="skill-card__description">
+                Working at Facebook has taught me a lot about how to understand
+                users, solve problems and build great products.
+              </p>
+            </li>
+
+            <li class="skillset__item skill-card">
+              <div class="skill-card__icon" aria-hidden="true">
+                <img
+                  src="src/assets/icons/visual-design.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+              </div>
+              <h3 class="skill-card__title">Visual Design</h3>
+              <p class="skill-card__description">
+                My experience at dribbble has helped me learn to develop the eye
+                for design. Colors, typography, layout and the whole package.
+              </p>
+            </li>
+
+            <li class="skillset__item skill-card">
+              <div class="skill-card__icon" aria-hidden="true">
+                <img
+                  src="src/assets/icons/motion-design.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+              </div>
+              <h3 class="skill-card__title">Motion Design</h3>
+              <p class="skill-card__description">
+                I started my design journey with motion design in my college
+                days. Motion is something that really fascinates me because of
+                the flexibility of story telling.
+              </p>
+            </li>
+
+            <li class="skillset__item skill-card">
+              <div class="skill-card__icon" aria-hidden="true">
+                <img
+                  src="src/assets/icons/photography.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+              </div>
+              <h3 class="skill-card__title">Photography</h3>
+              <p class="skill-card__description">
+                Clicking pictures really brings out the creative in me.
+                Phtography really makes you look and percieve things in a
+                different way.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="clients" aria-label="Clients and partners">
+        <h2 class="visually-hidden">Companies I’ve worked with</h2>
+
+        <div class="clients__track">
+          <ul class="clients__list">
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-cbre.svg"
+                alt="CBRE"
+                class="clients__logo"
+                width="85"
+                height="21"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-epiq.svg"
+                alt="epiq"
+                class="clients__logo"
+                width="71"
+                height="29"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-3.svg"
+                alt="Partner logo"
+                class="clients__logo"
+                width="28"
+                height="28"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-4.svg"
+                alt="Partner logo"
+                class="clients__logo"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-5.svg"
+                alt="Partner logo"
+                class="clients__logo"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-6.svg"
+                alt="Partner logo"
+                class="clients__logo"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </li>
+          </ul>
+
+          <ul class="clients__list" aria-hidden="true">
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-cbre.svg"
+                alt=""
+                class="clients__logo"
+                width="85"
+                height="21"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-epiq.svg"
+                alt=""
+                class="clients__logo"
+                width="71"
+                height="29"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-3.svg"
+                alt=""
+                class="clients__logo"
+                width="28"
+                height="28"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-4.svg"
+                alt=""
+                class="clients__logo"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-5.svg"
+                alt=""
+                class="clients__logo"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </li>
+            <li class="clients__item">
+              <img
+                src="src/assets/icons/client-6.svg"
+                alt=""
+                class="clients__logo"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="work" id="work">
+        <div class="work__container container">
+          <div class="work__column">
+            <div class="work__header">
+              <span class="work__label section-label">My projects</span>
+              <h2 class="work__title section-title">
+                Work that I’ve done for the past 8 years
+              </h2>
+            </div>
+
+            <article class="work-card">
+              <a href="#" class="work-card__link">
+                <div class="work-card__media">
+                  <img
+                    src="src/assets/images/work-1.jpg"
+                    alt="Restaurant Website Design on laptop"
+                    class="work-card__image"
+                    width="636"
+                    height="620"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__body">
+                  <h3 class="work-card__title">Restaurant Website Design</h3>
+                  <p class="work-card__description">
+                    I worked with the guys at CBRE to redesign their entire
+                    website and mobile app fro both Android and iOS. This
+                    project lasted for 4 months and was a very challenging one.
+                  </p>
+                </div>
+              </a>
+            </article>
+
+            <article class="work-card">
+              <a href="#" class="work-card__link">
+                <div class="work-card__media">
+                  <img
+                    src="src/assets/images/work-2.jpg"
+                    alt="Mobile weather app interface"
+                    class="work-card__image"
+                    width="636"
+                    height="620"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__body">
+                  <h3 class="work-card__title">Restaurant Website Design</h3>
+                  <p class="work-card__description">
+                    I worked with the guys at CBRE to redesign their entire
+                    website and mobile app fro both Android and iOS. This
+                    project lasted for 4 months and was a very challenging one.
+                  </p>
+                </div>
+              </a>
+            </article>
+          </div>
+
+          <div class="work__column">
+            <article class="work-card">
+              <a href="#" class="work-card__link">
+                <div class="work-card__media">
+                  <img
+                    src="src/assets/images/work-3.jpg"
+                    alt="CoinView mobile app"
+                    class="work-card__image"
+                    width="636"
+                    height="620"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__body">
+                  <h3 class="work-card__title">Restaurant Website Design</h3>
+                  <p class="work-card__description">
+                    I worked with the guys at CBRE to redesign their entire
+                    website and mobile app fro both Android and iOS. This
+                    project lasted for 4 months and was a very challenging one.
+                  </p>
+                </div>
+              </a>
+            </article>
+
+            <article class="work-card">
+              <a href="#" class="work-card__link">
+                <div class="work-card__media">
+                  <img
+                    src="src/assets/images/work-4.jpg"
+                    alt="Restaurant Website Design on laptop"
+                    class="work-card__image"
+                    width="636"
+                    height="620"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__body">
+                  <h3 class="work-card__title">Restaurant Website Design</h3>
+                  <p class="work-card__description">
+                    I worked with the guys at CBRE to redesign their entire
+                    website and mobile app fro both Android and iOS. This
+                    project lasted for 4 months and was a very challenging one.
+                  </p>
+                </div>
+              </a>
+            </article>
+
+            <div class="work__footer">
+              <a
+                href="#all-projects"
+                class="work__button button button--outline"
+              >
+                View all projects
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-split feature-split--violet">
+        <div class="feature-split__content">
+          <div class="feature-split__inner">
+            <h2 class="feature-split__title section-title section-title--dark">
+              Instagram
+            </h2>
+            <p class="feature-split__description">
+              If you area a person who enjoys photography, then I highly
+              recommend that you check out my Instagram. I’m an avid traveller
+              and I capture the best moments that I would love to cherish with
+              the world
+            </p>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="feature-split__link text-link"
+            >
+              Follow me on IG
+            </a>
+          </div>
+        </div>
+
+        <div class="feature-split__media">
+          <img
+            src="src/assets/images/instagram.jpg"
+            alt="View of clouds and sunset from an airplane window"
+            class="feature-split__image"
+            width="720"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section class="dribbble" id="dribbble">
+        <div class="dribbble__container container">
+          <div class="dribbble__inner">
+            <div class="dribbble__header">
+              <h2 class="dribbble__title section-title">Dribbble</h2>
+              <p class="dribbble__description">
+                Each dribbble shot is made with love and care. Do check out my
+                work on Dribbble. Likes and comments are appreciated.
+              </p>
+              <a
+                href="https://dribbble.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="dribbble__link text-link text-link--light"
+              >
+                Follow me on Dribbble
+              </a>
+            </div>
+
+            <div class="dribbble__browser browser-window">
+              <div class="browser-window__header" aria-hidden="true">
+                <span class="browser-window__dot"></span>
+                <span class="browser-window__dot"></span>
+                <span class="browser-window__dot"></span>
+              </div>
+              <div class="browser-window__body">
+                <img
+                  src="src/assets/images/dribbble-shots.jpg"
+                  alt="Grid of Dribbble design shots"
+                  class="browser-window__image"
+                  width="1076"
+                  height="640"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="testimonials__container container">
+          <div class="testimonials__header">
+            <h2 class="testimonials__title section-title">
+              This is what people say about me
+            </h2>
+            <p class="testimonials__description">
+              Here are a few lines from people who I have worked with over the
+              past 8+ years in my design career.
+            </p>
+            <a
+              href="#all-testimonials"
+              class="testimonials__link text-link text-link--light"
+            >
+              See all testimonials
+            </a>
+          </div>
+
+          <ul class="testimonials__list">
+            <li class="testimonials__item testimonial-card">
+              <div class="testimonial-card__media">
+                <img
+                  src="src/assets/images/testimonial-1.jpg"
+                  alt="Workspace with laptop and smartphone"
+                  class="testimonial-card__image"
+                  width="636"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <blockquote class="testimonial-card__body">
+                <p class="testimonial-card__quote">
+                  ‘’Robin is one of the best designers I have worked with in my
+                  entire life. He is a designer who is very capable of taking up
+                  complex projects and delivers impeccable design.’’
+                </p>
+                <footer class="testimonial-card__author">
+                  <cite class="testimonial-card__name">Richard Owens</cite>
+                  <span class="testimonial-card__role">CEO, Company 1</span>
+                </footer>
+              </blockquote>
+            </li>
+
+            <li class="testimonials__item testimonial-card">
+              <div class="testimonial-card__media">
+                <img
+                  src="src/assets/images/testimonial-2.jpg"
+                  alt="Team discussion near a whiteboard"
+                  class="testimonial-card__image"
+                  width="636"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <blockquote class="testimonial-card__body">
+                <p class="testimonial-card__quote">
+                  ‘’I think Robin has an incredible gift. It has been an
+                  absolute pleasure to work with a designer of this caliber.’’
+                </p>
+                <footer class="testimonial-card__author">
+                  <cite class="testimonial-card__name">Emily Parker</cite>
+                  <span class="testimonial-card__role">CEO, Company 2</span>
+                </footer>
+              </blockquote>
+            </li>
+
+            <li class="testimonials__item testimonial-card">
+              <div class="testimonial-card__media">
+                <img
+                  src="src/assets/images/testimonial-3.jpg"
+                  alt="Design team collaborating at a wooden table"
+                  class="testimonial-card__image"
+                  width="636"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <blockquote class="testimonial-card__body">
+                <p class="testimonial-card__quote">
+                  ‘’All I can say that, Robin is a phenomenal designer. The
+                  wavelength at which he thinks is astoundaing. I love the
+                  focus, passion and attention to detial in the design.’’
+                </p>
+                <footer class="testimonial-card__author">
+                  <cite class="testimonial-card__name">Vincent Rudd</cite>
+                  <span class="testimonial-card__role">CEO, Company 1</span>
+                </footer>
+              </blockquote>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="photography" id="photography">
+        <div class="photography__container container">
+          <div class="photography__header">
+            <h2 class="photography__title section-title">Photography</h2>
+            <p class="photography__description">
+              Here is a collection of my best travel pictures that I took while
+              travelling places all around the world.
+            </p>
+          </div>
+
+          <div
+            class="photography__tabs"
+            role="tablist"
+            aria-label="Travel destinations"
+          >
+            <button
+              type="button"
+              class="photography__tab is-active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-italy"
+              id="tab-italy"
+            >
+              Italy
+            </button>
+            <button
+              type="button"
+              class="photography__tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-australia"
+              id="tab-australia"
+            >
+              Australia
+            </button>
+            <button
+              type="button"
+              class="photography__tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-india"
+              id="tab-india"
+            >
+              India
+            </button>
+            <button
+              type="button"
+              class="photography__tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-brazil"
+              id="tab-brazil"
+            >
+              Brazil
+            </button>
+          </div>
+
+          <div
+            class="photography__panel is-active"
+            role="tabpanel"
+            id="panel-italy"
+            aria-labelledby="tab-italy"
+          >
+            <ul class="photography__grid">
+              <li class="photography__item">
+                <img
+                  src="src/assets/images/italy-1.jpg"
+                  alt="Narrow cobblestone street in Italy"
+                  class="photography__image"
+                  width="306"
+                  height="420"
+                  loading="lazy"
+                />
+              </li>
+              <li class="photography__item">
+                <img
+                  src="src/assets/images/italy-2.jpg"
+                  alt="Outdoor cafe by a canal in Venice"
+                  class="photography__image"
+                  width="306"
+                  height="420"
+                  loading="lazy"
+                />
+              </li>
+              <li class="photography__item">
+                <img
+                  src="src/assets/images/italy-3.jpg"
+                  alt="Gondola and Rialto Bridge in Venice"
+                  class="photography__image"
+                  width="306"
+                  height="420"
+                  loading="lazy"
+                />
+              </li>
+              <li class="photography__item">
+                <img
+                  src="src/assets/images/italy-4.jpg"
+                  alt="Colorful cliffside village of Cinque Terre"
+                  class="photography__image"
+                  width="306"
+                  height="420"
+                  loading="lazy"
+                />
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="photography__panel"
+            role="tabpanel"
+            id="panel-australia"
+            aria-labelledby="tab-australia"
+            hidden
+          >
+            <ul class="photography__grid">
+              <!-- 4 фотографии для Австралии -->
+            </ul>
+          </div>
+
+          <div
+            class="photography__panel"
+            role="tabpanel"
+            id="panel-india"
+            aria-labelledby="tab-india"
+            hidden
+          >
+            <ul class="photography__grid">
+              <!-- 4 фотографии для Индии -->
+            </ul>
+          </div>
+
+          <div
+            class="photography__panel"
+            role="tabpanel"
+            id="panel-brazil"
+            aria-labelledby="tab-brazil"
+            hidden
+          >
+            <ul class="photography__grid">
+              <!-- 4 фотографии для Бразилии -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact__container container">
+          <div class="contact__inner">
+            <div class="contact__header">
+              <h2 class="contact__title section-title">Let’s get started</h2>
+              <p class="contact__description">
+                Now that you know a lot about me, let me know if you are
+                interested to work with me.
+              </p>
+            </div>
+
+            <form class="contact__form contact-form" action="#" method="post">
+              <div class="contact-form__field">
+                <label for="contact-name" class="contact-form__label"
+                  >Name</label
+                >
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="contact-form__input"
+                  required
+                />
+              </div>
+
+              <div class="contact-form__field">
+                <label for="contact-email" class="contact-form__label"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="contact-form__input"
+                  required
+                />
+              </div>
+
+              <div class="contact-form__field">
+                <label for="contact-message" class="contact-form__label"
+                  >Message</label
+                >
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="contact-form__input contact-form__input--textarea"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="contact-form__submit button">
+                Let’s get started
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a href="#" class="footer__logo logo" aria-label="Home">
+              <img
+                src="src/assets/icons/logo.svg"
+                alt="Robin.W Logo"
+                width="130"
+                height="40"
+              />
+            </a>
+
+            <ul class="footer__socials socials">
+              <li class="socials__item">
+                <a
+                  href="https://twitter.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="socials__link"
+                  aria-label="Twitter"
+                >
+                  <img
+                    src="src/assets/icons/twitter.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </a>
+              </li>
+              <li class="socials__item">
+                <a
+                  href="https://dribbble.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="socials__link"
+                  aria-label="Dribbble"
+                >
+                  <img
+                    src="src/assets/icons/dribbble.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </a>
+              </li>
+              <li class="socials__item">
+                <a
+                  href="https://linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="socials__link"
+                  aria-label="LinkedIn"
+                >
+                  <img
+                    src="src/assets/icons/linkedin.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <nav class="footer__nav" aria-label="Footer navigation">
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="#" class="footer__link">Home</a>
+              </li>
+              <li class="footer__item">
+                <a href="#about" class="footer__link">About</a>
+              </li>
+              <li class="footer__item">
+                <a href="#work" class="footer__link">Work</a>
+              </li>
+              <li class="footer__item">
+                <a href="#process" class="footer__link">Process</a>
+              </li>
+            </ul>
+
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="#store" class="footer__link">Store</a>
+              </li>
+              <li class="footer__item">
+                <a href="#blog" class="footer__link">Blog</a>
+              </li>
+              <li class="footer__item">
+                <a href="#reading-list" class="footer__link">Reading List</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <p class="footer__copyright">
+          Not Copyright 2020 &bull; Robin Williams. Webflow cloneable
+        </p>
+      </div>
+    </footer>
+
+    <script src="src/js/main.js" type="module"></script>
+  </body>
+</html>
